@@ -1,0 +1,83 @@
+2026-05-25T20:22:23.958+07:00  INFO 28660 --- [SS10_B5] [Test worker] c.demo.ss10_b5.Ss10B5ApplicationTests    : Starting Ss10B5ApplicationTests using Java 17.0.12 with PID 28660 (started by Admin in C:\java_service\SS10_B5)
+2026-05-25T20:22:23.960+07:00  INFO 28660 --- [SS10_B5] [Test worker] c.demo.ss10_b5.Ss10B5ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T20:22:26.062+07:00  INFO 28660 --- [SS10_B5] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T20:22:26.245+07:00  INFO 28660 --- [SS10_B5] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 120 ms. Found 0 JPA repository interfaces.
+2026-05-25T20:22:30.245+07:00  INFO 28660 --- [SS10_B5] [Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T20:22:30.726+07:00  INFO 28660 --- [SS10_B5] [Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T20:22:34.364+07:00  INFO 28660 --- [SS10_B5] [Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T20:22:34.478+07:00  INFO 28660 --- [SS10_B5] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T20:22:35.768+07:00  INFO 28660 --- [SS10_B5] [Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e0327dd
+2026-05-25T20:22:35.778+07:00  INFO 28660 --- [SS10_B5] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T20:22:36.035+07:00  WARN 28660 --- [SS10_B5] [Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T20:22:36.195+07:00  INFO 28660 --- [SS10_B5] [Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_ss10_b5?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: db_ss10_b5/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T20:22:38.204+07:00  INFO 28660 --- [SS10_B5] [Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T20:22:38.225+07:00  INFO 28660 --- [SS10_B5] [Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T20:22:38.583+07:00  WARN 28660 --- [SS10_B5] [Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T20:22:39.493+07:00  INFO 28660 --- [SS10_B5] [Test worker] c.demo.ss10_b5.Ss10B5ApplicationTests    : Started Ss10B5ApplicationTests in 15.972 seconds (process running for 18.067)
+2026-05-25T20:22:40.731+07:00  INFO 28660 --- [SS10_B5] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T20:22:40.860+07:00  INFO 28660 --- [SS10_B5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T20:22:41.081+07:00  INFO 28660 --- [SS10_B5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-25T20:24:27.287+07:00  INFO 5736 --- [SS10_B5] [restartedMain] com.demo.ss10_b5.Ss10B5Application       : Starting Ss10B5Application using Java 17.0.12 with PID 5736 (C:\java_service\SS10_B5\build\classes\java\main started by Admin in C:\java_service\SS10_B5)
+2026-05-25T20:24:27.292+07:00  INFO 5736 --- [SS10_B5] [restartedMain] com.demo.ss10_b5.Ss10B5Application       : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T20:24:27.355+07:00  INFO 5736 --- [SS10_B5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T20:24:27.355+07:00  INFO 5736 --- [SS10_B5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T20:24:28.206+07:00  INFO 5736 --- [SS10_B5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T20:24:28.238+07:00  INFO 5736 --- [SS10_B5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 JPA repository interfaces.
+2026-05-25T20:24:29.695+07:00  INFO 5736 --- [SS10_B5] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T20:24:29.721+07:00  INFO 5736 --- [SS10_B5] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T20:24:29.722+07:00  INFO 5736 --- [SS10_B5] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T20:24:29.823+07:00  INFO 5736 --- [SS10_B5] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2468 ms
+2026-05-25T20:24:30.282+07:00  INFO 5736 --- [SS10_B5] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T20:24:30.424+07:00  INFO 5736 --- [SS10_B5] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T20:24:32.063+07:00  INFO 5736 --- [SS10_B5] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T20:24:32.160+07:00  INFO 5736 --- [SS10_B5] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T20:24:32.688+07:00  INFO 5736 --- [SS10_B5] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@60c1c29a
+2026-05-25T20:24:32.692+07:00  INFO 5736 --- [SS10_B5] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T20:24:32.801+07:00  WARN 5736 --- [SS10_B5] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T20:24:32.840+07:00  INFO 5736 --- [SS10_B5] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_ss10_b5?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: db_ss10_b5/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T20:24:33.623+07:00  INFO 5736 --- [SS10_B5] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T20:24:33.642+07:00  INFO 5736 --- [SS10_B5] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T20:24:33.965+07:00  WARN 5736 --- [SS10_B5] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T20:24:35.337+07:00  INFO 5736 --- [SS10_B5] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T20:24:35.347+07:00  INFO 5736 --- [SS10_B5] [restartedMain] com.demo.ss10_b5.Ss10B5Application       : Started Ss10B5Application in 8.672 seconds (process running for 9.612)
+2026-05-25T20:25:08.251+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-25T20:25:08.252+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-25T20:25:08.254+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-25T20:25:08.624+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.aop.ServiceLoggingAspect  : Start method: CheckoutService.checkout(..)
+2026-05-25T20:25:08.625+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.service.CheckoutService   : Checkout started, orderCode=ORDER001, amount=100000.0
+2026-05-25T20:25:08.626+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.aop.ServiceLoggingAspect  : Start method: OrderService.createPendingOrder(..)
+2026-05-25T20:25:08.628+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.aop.ServiceLoggingAspect  : Finish method: OrderService.createPendingOrder(..), result=com.demo.ss10_b5.model.Order@4ecd77e4
+2026-05-25T20:25:08.628+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.aop.ServiceLoggingAspect  : Start method: PaymentService.processPayment(..)
+2026-05-25T20:25:08.629+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.aop.ServiceLoggingAspect  : Finish method: PaymentService.processPayment(..), result=true
+2026-05-25T20:25:08.629+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.aop.ServiceLoggingAspect  : Start method: InventoryService.deductStock(..)
+2026-05-25T20:25:08.629+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.service.InventoryService  : Inventory deducted, orderCode=ORDER001, remainingStock=4
+2026-05-25T20:25:08.629+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.aop.ServiceLoggingAspect  : Finish method: InventoryService.deductStock(..), result=null
+2026-05-25T20:25:08.630+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.service.CheckoutService   : Checkout success, orderCode=ORDER001
+2026-05-25T20:25:08.630+07:00  INFO 5736 --- [SS10_B5] [http-nio-8080-exec-1] c.demo.ss10_b5.aop.ServiceLoggingAspect  : Finish method: CheckoutService.checkout(..), result=com.demo.ss10_b5.model.Order@4ecd77e4
+2026-05-25T20:25:41.408+07:00  INFO 5736 --- [SS10_B5] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T20:25:41.570+07:00  INFO 5736 --- [SS10_B5] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T20:25:41.574+07:00  INFO 5736 --- [SS10_B5] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T20:25:41.578+07:00  INFO 5736 --- [SS10_B5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T20:25:41.588+07:00  INFO 5736 --- [SS10_B5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
